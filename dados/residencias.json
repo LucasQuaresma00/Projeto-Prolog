@@ -1,0 +1,166 @@
+[
+  {
+    "id": 1,
+    "nome": "Residência de demonstração",
+    "distribuidora": "EQUATORIAL PA",
+    "modalidade": "convencional",
+    "limite_potencia_w": 8000,
+    "usos": [
+      {
+        "id": 1,
+        "residencia_id": 1,
+        "catalogo_id": 1,
+        "rotulo": "geladeira",
+        "nome": "Geladeira",
+        "potencia_w": 61.1,
+        "quantidade": 1,
+        "categoria": "fixo",
+        "duracao_min": null,
+        "janela_ini_min": null,
+        "janela_fim_min": null,
+        "dias": "util,fim_semana",
+        "habitual_inicio_min": null
+      },
+      {
+        "id": 2,
+        "residencia_id": 1,
+        "catalogo_id": 4,
+        "rotulo": "maquina_lavar",
+        "nome": "Máquina de lavar",
+        "potencia_w": 207.0,
+        "quantidade": 1,
+        "categoria": "flexivel",
+        "duracao_min": 90,
+        "janela_ini_min": 480,
+        "janela_fim_min": 1320,
+        "dias": "util,fim_semana",
+        "habitual_inicio_min": 960
+      },
+      {
+        "id": 3,
+        "residencia_id": 1,
+        "catalogo_id": 3,
+        "rotulo": "ar_condicionado",
+        "nome": "Ar-condicionado",
+        "potencia_w": 1065.0,
+        "quantidade": 1,
+        "categoria": "flexivel",
+        "duracao_min": 240,
+        "janela_ini_min": 900,
+        "janela_fim_min": 1380,
+        "dias": "util,fim_semana",
+        "habitual_inicio_min": 960
+      },
+      {
+        "id": 4,
+        "residencia_id": 1,
+        "catalogo_id": 7,
+        "rotulo": "televisao",
+        "nome": "TV LED 43 pol (referência)",
+        "potencia_w": 100.0,
+        "quantidade": 2,
+        "categoria": "flexivel",
+        "duracao_min": 240,
+        "janela_ini_min": 480,
+        "janela_fim_min": 1320,
+        "dias": "util,fim_semana",
+        "habitual_inicio_min": null
+      }
+    ],
+    "incompatibilidades": []
+  },
+  {
+    "id": 2,
+    "nome": "Cenário de demonstração",
+    "distribuidora": null,
+    "modalidade": "branca",
+    "limite_potencia_w": 5500,
+    "usos": [
+      {
+        "id": 5,
+        "residencia_id": 2,
+        "catalogo_id": null,
+        "rotulo": "chuveiro",
+        "nome": "Chuveiro elétrico",
+        "potencia_w": 5500,
+        "quantidade": 1,
+        "categoria": "flexivel",
+        "duracao_min": 60,
+        "janela_ini_min": 960,
+        "janela_fim_min": 1320,
+        "dias": "util",
+        "habitual_inicio_min": 1080
+      },
+      {
+        "id": 6,
+        "residencia_id": 2,
+        "catalogo_id": null,
+        "rotulo": "maquina_lavar",
+        "nome": "Máquina de lavar",
+        "potencia_w": 1000,
+        "quantidade": 1,
+        "categoria": "flexivel",
+        "duracao_min": 90,
+        "janela_ini_min": 480,
+        "janela_fim_min": 1320,
+        "dias": "util",
+        "habitual_inicio_min": 1140
+      },
+      {
+        "id": 7,
+        "residencia_id": 2,
+        "catalogo_id": null,
+        "rotulo": "ferro",
+        "nome": "Ferro de passar",
+        "potencia_w": 1200,
+        "quantidade": 1,
+        "categoria": "flexivel",
+        "duracao_min": 60,
+        "janela_ini_min": 540,
+        "janela_fim_min": 1260,
+        "dias": "util",
+        "habitual_inicio_min": 1170
+      },
+      {
+        "id": 8,
+        "residencia_id": 2,
+        "catalogo_id": null,
+        "rotulo": "ar_condicionado",
+        "nome": "Ar-condicionado",
+        "potencia_w": 1100,
+        "quantidade": 1,
+        "categoria": "flexivel",
+        "duracao_min": 180,
+        "janela_ini_min": 900,
+        "janela_fim_min": 1380,
+        "dias": "util",
+        "habitual_inicio_min": 1200
+      }
+    ],
+    "incompatibilidades": [],
+    "cenario_planejamento": true,
+    "tarifa_ilustrativa": false,
+    "tarifa_branca": {
+      "fora_ponta": 0.6,
+      "intermediario": 0.95,
+      "ponta": 1.45
+    },
+    "faixas": [
+      {
+        "posto": "intermediario",
+        "ini_min": 1020,
+        "fim_min": 1080
+      },
+      {
+        "posto": "ponta",
+        "ini_min": 1080,
+        "fim_min": 1260
+      },
+      {
+        "posto": "intermediario",
+        "ini_min": 1260,
+        "fim_min": 1320
+      }
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "motor": "clpfd",
+  "dia": "util",
+  "modalidade": "branca",
+  "tarifa": {
+    "branca": {
+      "fora_ponta": 0.84514,
+      "intermediario": 1.41108,
+      "ponta": 2.18303
+    },
+    "faixas": [
+      {
+        "posto": "intermediario",
+        "ini_min": 840,
+        "fim_min": 930
+      },
+      {
+        "posto": "ponta",
+        "ini_min": 930,
+        "fim_min": 1080
+      }
+    ]
+  },
+  "bandeira_adicional": 0.0,
+  "limite_potencia_w": 8000,
+  "equipamentos": [
+    {
+      "id": "geladeira",
+      "nome": "Geladeira",
+      "potencia_w": 61,
+      "categoria": "fixo"
+    },
+    {
+      "id": "maquina_lavar",
+      "nome": "Maquina de lavar",
+      "potencia_w": 207,
+      "categoria": "flexivel",
+      "duracao_min": 90,
+      "janela_ini_min": 480,
+      "janela_fim_min": 1320,
+      "dias": [
+        "util",
+        "fim_semana"
+      ],
+      "habitual_inicio_min": 960
+    },
+    {
+      "id": "ar_condicionado",
+      "nome": "Ar-condicionado",
+      "potencia_w": 1065,
+      "categoria": "limitado",
+      "duracao_min": 240,
+      "janela_ini_min": 900,
+      "janela_fim_min": 1380,
+      "dias": [
+        "util",
+        "fim_semana"
+      ],
+      "habitual_inicio_min": 960
+    },
+    {
+      "id": "chuveiro",
+      "nome": "Chuveiro eletrico",
+      "potencia_w": 5500,
+      "categoria": "limitado",
+      "duracao_min": 30,
+      "janela_ini_min": 960,
+      "janela_fim_min": 1260,
+      "dias": [
+        "util",
+        "fim_semana"
+      ],
+      "habitual_inicio_min": 1020
+    }
+  ],
+  "incompativeis": []
+}

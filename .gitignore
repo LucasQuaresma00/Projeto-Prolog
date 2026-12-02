@@ -1,0 +1,20 @@
+# Cache e compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais (caso crie um no futuro)
+venv/
+.venv/
+env/
+
+# Cache de testes e ferramentas
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Arquivos de sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+DatGeracaoConjuntoDados;DscREH;SigAgente;NumCNPJDistribuidora;DatInicioVigencia;DatFimVigencia;DscBaseTarifaria;DscSubGrupo;DscModalidadeTarifaria;DscClasse;DscSubClasse;DscDetalhe;NomPostoTarifario;DscUnidadeTerciaria;SigAgenteAcessante;VlrTUSD;VlrTE
+2026-11-01;REH EXEMPLO;EXEMPLO;00000000000000;2026-01-01;2026-12-31;Tarifa de Aplicação;B1;Convencional;Residencial;Residencial;Não se aplica;Não se aplica;MWh;Não se aplica;480,00;320,00
+2026-11-01;REH EXEMPLO;EXEMPLO;00000000000000;2026-01-01;2026-12-31;Tarifa de Aplicação;B1;Branca;Residencial;Residencial;Não se aplica;Fora ponta;MWh;Não se aplica;370,00;280,00
+2026-11-01;REH EXEMPLO;EXEMPLO;00000000000000;2026-01-01;2026-12-31;Tarifa de Aplicação;B1;Branca;Residencial;Residencial;Não se aplica;Intermediário;MWh;Não se aplica;650,00;300,00
+2026-11-01;REH EXEMPLO;EXEMPLO;00000000000000;2026-01-01;2026-12-31;Tarifa de Aplicação;B1;Branca;Residencial;Residencial;Não se aplica;Ponta;MWh;Não se aplica;1070,00;330,00
+2026-11-01;REH EXEMPLO;EXEMPLO;00000000000000;2026-01-01;2026-12-31;Tarifa de Aplicação;B3;Convencional;Comercial;Comercial;Não se aplica;Não se aplica;MWh;Não se aplica;999,00;999,00
+2026-11-01;REH EXEMPLO;EXEMPLO;00000000000000;2026-01-01;2026-12-31;Tarifa de Aplicação;B1;Convencional;Residencial;Residencial;Não se aplica;Não se aplica;kW;Não se aplica;5,00;5,00
+2026-11-01;REH EXEMPLO;EXEMPLO;00000000000000;2026-01-01;2026-12-31;Tarifa de Aplicação;B1;Convencional;Residencial;Residencial Baixa Renda;Não se aplica;Não se aplica;MWh;Não se aplica;100,00;100,00

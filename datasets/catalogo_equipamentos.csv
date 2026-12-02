@@ -1,0 +1,8 @@
+tipo,fabricante,modelo,potencia_w,consumo_kwh_mes,categoria,duracao_tipica_min,fonte
+geladeira,BRITÂNIA,BRF533ID frost free,,44.0,fixo,,"INMETRO/PBE Refrigeradores (tabela de 31/12/2025): 44,0 kWh/mês. Potência média = kWh/mês ÷ 720 h"
+frigobar,BRITÂNIA,BFG85B,,12.0,fixo,,"INMETRO/PBE Refrigeradores (tabela de 31/12/2025): 12,0 kWh/mês. Potência média = kWh/mês ÷ 720 h"
+ar_condicionado,AGRATTO,KNICST12F-02 split Hi-Wall inverter,1065,,flexivel,240,INMETRO/PBE Condicionadores de ar (tabela de 31/12/2025): potência consumida a 35 °C em carga total. A média real é menor (o compressor cicla)
+maquina_lavar,COLORMAQ,LCA 12 (12 kg),207,,flexivel,90,"INMETRO/PBE Lavadoras top load (edição 2022): 0,31 kWh por ciclo (água fria). Potência equivalente = 0,31 kWh ÷ 1,5 h; a duração do ciclo é premissa"
+ventilador,ARNO,VD40 mesa 40 cm 3 velocidades,106,,flexivel,240,INMETRO/PBE Ventiladores (tabela de 31/12/2025): 106 W na velocidade média (sem classe literal na tabela)
+chuveiro,GENERICO,Chuveiro elétrico 5500 W (referência),5500,,flexivel,30,Potência típica de etiqueta; não consta nas tabelas PBE enviadas
+televisao,GENERICO,TV LED 43 pol (referência),100,,flexivel,240,Estimativa de referência; não consta nas tabelas PBE enviadas

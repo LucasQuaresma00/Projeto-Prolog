@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "tipo": "geladeira",
+    "fabricante": "BRITÂNIA",
+    "modelo": "BRF533ID frost free",
+    "potencia_w": null,
+    "consumo_kwh_mes": 44.0,
+    "categoria": "fixo",
+    "duracao_tipica_min": null,
+    "fonte": "INMETRO/PBE Refrigeradores (tabela de 31/12/2025): 44,0 kWh/mês. Potência média = kWh/mês ÷ 720 h"
+  },
+  {
+    "id": 2,
+    "tipo": "frigobar",
+    "fabricante": "BRITÂNIA",
+    "modelo": "BFG85B",
+    "potencia_w": null,
+    "consumo_kwh_mes": 12.0,
+    "categoria": "fixo",
+    "duracao_tipica_min": null,
+    "fonte": "INMETRO/PBE Refrigeradores (tabela de 31/12/2025): 12,0 kWh/mês. Potência média = kWh/mês ÷ 720 h"
+  },
+  {
+    "id": 3,
+    "tipo": "ar_condicionado",
+    "fabricante": "AGRATTO",
+    "modelo": "KNICST12F-02 split Hi-Wall inverter",
+    "potencia_w": 1065.0,
+    "consumo_kwh_mes": null,
+    "categoria": "flexivel",
+    "duracao_tipica_min": 240,
+    "fonte": "INMETRO/PBE Condicionadores de ar (tabela de 31/12/2025): potência consumida a 35 °C em carga total. A média real é menor (o compressor cicla)"
+  },
+  {
+    "id": 4,
+    "tipo": "maquina_lavar",
+    "fabricante": "COLORMAQ",
+    "modelo": "LCA 12 (12 kg)",
+    "potencia_w": 207.0,
+    "consumo_kwh_mes": null,
+    "categoria": "flexivel",
+    "duracao_tipica_min": 90,
+    "fonte": "INMETRO/PBE Lavadoras top load (edição 2022): 0,31 kWh por ciclo (água fria). Potência equivalente = 0,31 kWh ÷ 1,5 h; a duração do ciclo é premissa"
+  },
+  {
+    "id": 5,
+    "tipo": "ventilador",
+    "fabricante": "ARNO",
+    "modelo": "VD40 mesa 40 cm 3 velocidades",
+    "potencia_w": 106.0,
+    "consumo_kwh_mes": null,
+    "categoria": "flexivel",
+    "duracao_tipica_min": 240,
+    "fonte": "INMETRO/PBE Ventiladores (tabela de 31/12/2025): 106 W na velocidade média (sem classe literal na tabela)"
+  },
+  {
+    "id": 6,
+    "tipo": "chuveiro",
+    "fabricante": "GENERICO",
+    "modelo": "Chuveiro elétrico 5500 W (referência)",
+    "potencia_w": 5500.0,
+    "consumo_kwh_mes": null,
+    "categoria": "flexivel",
+    "duracao_tipica_min": 30,
+    "fonte": "Potência típica de etiqueta; não consta nas tabelas PBE enviadas"
+  },
+  {
+    "id": 7,
+    "tipo": "televisao",
+    "fabricante": "GENERICO",
+    "modelo": "TV LED 43 pol (referência)",
+    "potencia_w": 100.0,
+    "consumo_kwh_mes": null,
+    "categoria": "flexivel",
+    "duracao_tipica_min": 240,
+    "fonte": "Estimativa de referência; não consta nas tabelas PBE enviadas"
+  }
+]

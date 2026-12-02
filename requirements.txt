@@ -1,0 +1,4 @@
+pandas>=2.0
+streamlit>=1.50
+pytest>=8.0
+# Requer tambem SWI-Prolog >= 9 instalado (comando `swipl` no PATH)
